@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff8e9">
+    <title>Ruang Ceria — Game Belajar Kelas 1</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌈%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Ruang Ceria, beranda" data-home>
+          <span class="brand-icon" aria-hidden="true">🌈</span>
+          <span>ruang<span class="brand-accent">ceria</span></span>
+        </a>
+        <div class="top-note"><span aria-hidden="true">✨</span> Belajar sambil bermain!</div>
+        <div class="star-count" aria-label="Bintang yang dikumpulkan">
+          <span aria-hidden="true">⭐</span><span id="total-stars">0</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="view home-view" id="home-view">
+          <div class="hero">
+            <div class="hero-copy">
+              <span class="eyebrow">PETUALANGAN KELAS 1</span>
+              <h1>Hai, teman belajar!<br><span>Siap jadi pintar?</span></h1>
+              <p>Pilih permainanmu. Jawab pertanyaan seru dan kumpulkan bintang!</p>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <span class="sun">☀️</span>
+              <span class="book">📚</span>
+              <span class="pencil">✏️</span>
+              <span class="sparkle sparkle-one">✦</span>
+              <span class="sparkle sparkle-two">✧</span>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">PILIH MISI</span>
+              <h2>Mau belajar apa hari ini?</h2>
+            </div>
+            <span class="round-count">5 soal per permainan</span>
+          </div>
+
+          <div class="subject-grid">
+            <button class="subject-card math-card" data-mode="math">
+              <span class="card-icon" aria-hidden="true">🔢</span>
+              <span class="card-content">
+                <span class="card-title">Ayo Berhitung</span>
+                <span class="card-description">Angka, tambah, dan kurang</span>
+                <span class="card-link">Mulai bermain <span aria-hidden="true">→</span></span>
+              </span>
+              <span class="card-decoration" aria-hidden="true">＋</span>
+            </button>
+            <button class="subject-card words-card" data-mode="words">
+              <span class="card-icon" aria-hidden="true">📖</span>
+              <span class="card-content">
+                <span class="card-title">Jago Kata</span>
+                <span class="card-description">Huruf, kata, dan membaca</span>
+                <span class="card-link">Mulai bermain <span aria-hidden="true">→</span></span>
+              </span>
+              <span class="card-decoration" aria-hidden="true">A</span>
+            </button>
+          </div>
+
+          <div class="encouragement">
+            <span class="encouragement-icon" aria-hidden="true">💡</span>
+            <p><strong>Ingat ya!</strong> Tidak apa-apa kalau salah. Kita belajar sedikit demi sedikit.</p>
+            <span class="encouragement-star" aria-hidden="true">⭐</span>
+          </div>
+        </section>
+
+        <section class="view game-view" id="game-view" hidden>
+          <div class="game-top">
+            <button class="back-button" id="back-button"><span aria-hidden="true">←</span> Pilih permainan</button>
+            <span class="game-mode-label" id="game-mode-label"></span>
+          </div>
+          <div class="progress-row">
+            <span id="question-number">Soal 1 dari 5</span>
+            <span class="progress-track"><span class="progress-fill" id="progress-fill"></span></span>
+            <span class="mini-stars"><span aria-hidden="true">⭐</span> <span id="round-stars">0</span></span>
+          </div>
+          <div class="question-card">
+            <div class="question-illustration" id="question-illustration" aria-hidden="true">🧠</div>
+            <span class="eyebrow">PILIH JAWABAN YANG BENAR</span>
+            <h1 id="question-text"></h1>
+            <div class="answer-grid" id="answer-grid"></div>
+            <div class="feedback" id="feedback" aria-live="polite" hidden></div>
+            <button class="next-button" id="next-button" hidden>Lanjut <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="gentle-reminder">Kamu hebat karena sudah mencoba! <span aria-hidden="true">🌱</span></p>
+        </section>
+
+        <section class="view result-view" id="result-view" hidden>
+          <div class="result-card">
+            <div class="result-confetti" aria-hidden="true">🎉</div>
+            <span class="eyebrow">MISI SELESAI</span>
+            <h1 id="result-title">Hebat sekali!</h1>
+            <p id="result-message"></p>
+            <div class="result-score">
+              <span class="score-medal" aria-hidden="true">🏅</span>
+              <span><strong id="result-score">0</strong><small>bintang didapat</small></span>
+            </div>
+            <div class="result-actions">
+              <button class="primary-button" id="play-again">Main lagi <span aria-hidden="true">↻</span></button>
+              <button class="secondary-button" data-home>Pilih permainan</button>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>Dirancang untuk belajar dengan gembira <span aria-hidden="true">💛</span></footer>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
